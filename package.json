@@ -1,0 +1,1 @@
+{"name":"@tj-nova-ltd/shiftrest","version":"1.0.0","private":false,"type":"module","scripts":{"test":"node test.mjs"},"license":"MIT"}
